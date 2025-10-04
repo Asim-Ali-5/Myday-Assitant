@@ -37,10 +37,10 @@ function updateTimeAndGreeting() {
   } else {
     greeting = "Good Night";
     emoji = "🌌";
-    bgColor = "linear-gradient(135deg, #141e30, #243b55)";
+    bgColor = "linear-gradient(135deg, #a8b6d0ff, #759ccaff)";
   }
 
-  greetElement.textContent = `${greeting}, Asim ${emoji}`;
+  greetElement.textContent = `${greeting} Asim ${emoji}`;
   document.body.style.background = bgColor;
 }
 
