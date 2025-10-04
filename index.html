@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyDay Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    
+    <!-- Header Section -->
+    <header>
+      <div class="greeting">
+        <h1 id="greet">Good Morning, Asim ☀️</h1>
+        <p id="time">10:45 AM</p>
+      </div>
+    </header>
+
+    <!-- Main Dashboard -->
+    <main>
+      <!-- Weather Card -->
+      <section class="card weather-card">
+        <h2>Weather</h2>
+        <p id="location">Lahore</p>
+        <p id="temp">28°C</p>
+        <p id="condition">Sunny</p>
+      </section>
+
+      <!-- To-Do List Card -->
+      <section class="card todo-card">
+        <h2>To-Do List</h2>
+        <div class="todo-input">
+          <input type="text" id="todo-input" placeholder="Add a new task...">
+          <button id="add-btn">Add</button>
+        </div>
+        <ul id="todo-list"></ul>
+      </section>
+
+      <!-- Quotes Card -->
+      <section class="card quote-card">
+        <h2>Quote of the Day</h2>
+        <p id="quote">"The future depends on what you do today."</p>
+        <button id="new-quote">New Quote</button>
+      </section>
+
+      <!-- Chatbot / AI Assistant -->
+      <section class="card chatbot-card">
+        <h2>MyDay Assistant</h2>
+        <div class="chat-box" id="chat-box">
+          <div class="message bot">Hello! How can I help you today?</div>
+        </div>
+        <div class="chat-input">
+          <input type="text" id="user-input" placeholder="Type a message...">
+          <button id="send-btn">Send</button>
+        </div>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

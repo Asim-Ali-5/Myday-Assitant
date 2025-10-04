@@ -1,0 +1,159 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1d2b64, #f8cdda);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 1s ease; 
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#greet {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+#time {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+/* Dashboard Grid */
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+/* Cards */
+.weather-card p {
+  font-size: 1.1rem;
+  margin: 6px 0;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  color: #fff;
+}
+
+/* To-Do List */
+.todo-input {
+  display: flex;
+  margin-bottom: 10px;
+}
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #ff4d4d;
+  font-size: 1rem;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  transform: scale(1.2);
+}
+
+
+#todo-input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+#add-btn {
+  background: #4CAF50;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+#todo-list {
+  list-style: none;
+  margin-top: 10px;
+}
+
+#todo-list li {
+  background: rgba(255,255,255,0.1);
+  margin-bottom: 8px;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+/* Chatbox */
+.chat-box {
+  height: 180px;
+  overflow-y: auto;
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.message {
+  margin-bottom: 10px;
+}
+
+.message.bot {
+  color: #ffd700;
+}
+
+.chat-input {
+  display: flex;
+}
+
+#user-input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+}
+
+#send-btn {
+  background: #2196F3;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-left: 5px;
+  cursor: pointer;
+}
